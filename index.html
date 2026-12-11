@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#050505">
+    <title>Jeray Chaves | Tarjeta de portafolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Rajdhani:wght@400;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles/styles.css">
+</head>
+<body>
+    <svg class="contours" id="contours" viewBox="0 0 1000 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
+
+    <main class="card">
+        <!-- PARTE SUPERIOR: foto + logo + QR -->
+        <section class="top">
+            <svg class="banner" viewBox="0 0 400 340" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                <rect width="400" height="340" fill="#0a0203"/>
+                <g stroke="#ff1a2e" fill="none" opacity=".45">
+                    <path d="M150 0L400 250M200 0L400 200M250 0L400 150M300 0L400 100"/>
+                    <path d="M0 330L120 210M0 290L90 200M0 250L60 190" opacity=".6"/>
+                </g>
+                <path d="M270 0H400V120Z" fill="#ff1a2e" opacity=".12"/>
+                <g transform="translate(400 0) scale(-1 1)" color="#ff1a2e" opacity=".75"><use href="#web"/></g>
+                <g transform="translate(222 84) skewX(-10)">
+                    <rect x="-8" y="-34" width="152" height="46" rx="6" fill="rgba(255,26,46,.12)" stroke="#ff1a2e" stroke-width="3" filter="url(#glow)"/>
+                    <text x="6" y="0" font-family="Anton,Impact,sans-serif" font-size="32" letter-spacing="9" fill="#fff">JERAY</text>
+                </g>
+                <g transform="translate(198 150) skewX(-10)" font-family="Anton,Impact,sans-serif" font-size="68">
+                    <text x="7" y="7" textLength="180" lengthAdjust="spacingAndGlyphs" fill="rgba(255,26,46,.25)">CHAVES</text>
+                    <text textLength="180" lengthAdjust="spacingAndGlyphs" fill="none" stroke="#ff1a2e" stroke-width="2.6" filter="url(#glow)">CHAVES</text>
+                </g>
+            </svg>
+
+            <div class="photo">
+                <svg class="ph" viewBox="0 0 100 120" aria-hidden="true"><circle cx="50" cy="40" r="18"/><path d="M14 118Q16 78 50 74Q84 78 86 118"/></svg>
+                <!-- foto.jpg junto a este index.html -->
+                <img src="./assets/foto.jpg" alt="Foto de Jeray Chaves" onerror="this.hidden = true">
+            </div>
+
+            <a class="qr" id="qrLink" href="#" aria-label="Código QR de este portafolio" title="Escanéame">
+                <svg id="qr" aria-hidden="true"></svg>
+                <span class="scan"></span>
+            </a>
+        </section>
+
+        <!-- PANEL ROJO -->
+        <section class="panel">
+            <header class="who">
+                <h1>Jeray Chaves</h1>
+                <p>Desarrollador web · Diseño UI</p>
+            </header>
+
+            <nav class="socials" aria-label="Redes y contacto">
+                <a class="soc gh" href="https://github.com/jeraychavesx" target="_blank" rel="noopener" aria-label="GitHub">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.921.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+                    <span>GitHub</span>
+                </a>
+                <a class="soc li" href="https://www.linkedin.com/in/jeray-santiago-chaves-zacipa/" target="_blank" rel="noopener" aria-label="LinkedIn">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                    <span>LinkedIn</span>
+                </a>
+                <a class="soc gm" href="mailto:jeray.chavesx@gmail.com" aria-label="Gmail">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></svg>
+                    <span>Gmail</span>
+                </a>
+            </nav>
+
+            <h2 class="lbl">Proyectos</h2>
+            <div class="grid" id="grid"></div>
+
+            <h2 class="lbl">Habilidades</h2>
+            <div class="chips" id="chips"></div>
+
+            <footer class="foot">© 2026 Jeray Chaves</footer>
+        </section>
+    </main>
+
+    <!-- Recursos SVG -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <defs>
+            <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+                <feGaussianBlur stdDeviation="2.5" result="b"/>
+                <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+            </filter>
+            <path id="spark" d="M0 -10Q1 -1 10 0Q1 1 0 10Q-1 1 -10 0Q-1 -1 0 -10Z"/>
+            <g id="web" fill="none" stroke="currentColor" stroke-width="1.4" transform="scale(.34)">
+                <path d="M0 0L200 0M0 0L185 60M0 0L150 130M0 0L60 185M0 0L0 200"/>
+                <path d="M40 0Q35 35 0 40M80 0Q70 70 0 80M120 0Q105 105 0 120M160 0Q140 140 0 160M200 0Q175 175 0 200"/>
+            </g>
+        </defs>
+    </svg>
+
+    <script src="./js/qrcode.js"></script>
+    <script src="./js/tarjeta.js"></script>
+</body>
+</html>
